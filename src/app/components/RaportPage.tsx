@@ -21,14 +21,25 @@ const roundOneMatches: Match[] = [
 ];
 
 const roundTwoMatches: Match[] = [
-  { playerOne: "Blackart", gangOne: "Warp-Fried Spritzers", houseOne: "Escher", playerTwo: "Karmatis", gangTwo: "Architekci Ciał", houseTwo: "Van Saar" },
-  { playerOne: "Aternn", gangOne: "The Blacklight Coven", houseOne: "Escher", playerTwo: "End3r", gangTwo: "Salamanders", houseTwo: "Ironhead Squat Prospectors" },
-  { playerOne: "Werjan", gangOne: "Menażeria Moxxi", houseOne: "Escher", playerTwo: "kacpa022", gangTwo: "Złomowi Piraci", houseTwo: "Orlock" },
-  { playerOne: "Marcin z Chmielu", gangOne: "TOO FAST FOR LOVE", houseOne: "Escher", playerTwo: "LosAntos237", gangTwo: "Procesja Odkupienia", houseTwo: "Cawdor" },
-  { playerOne: "Adam1983", gangOne: "Wyld Babes", houseOne: "Escher", playerTwo: "Beton", gangTwo: "Brzydcy i źli", houseTwo: "Goliath" },
-  { playerOne: "Ciruell", gangOne: "Chłopaki \"Gryzaki\"", houseOne: "Free Ogryns", playerTwo: "Sir Cedric", gangTwo: "Gluteus Maximus", houseTwo: "Goliath" },
-  { playerOne: "Projectpanda", gangOne: "Die Schrotthersteller", houseOne: "Free Ogryns", playerTwo: "Vilard", gangTwo: "Judges of Sector 67", houseTwo: "Enforcers" },
-  { playerOne: "D’ark", gangOne: "V-rage", houseOne: "Goliath", playerTwo: "BrotherPit", gangTwo: "Cheap Bastards", houseTwo: "Delaque" },
+  { playerOne: "Blackart", gangOne: "Warp-Fried Spritzers", houseOne: "Escher", playerTwo: "Karmatis", gangTwo: "Architekci Ciał", houseTwo: "Van Saar", resultOne: "lose", resultTwo: "win" },
+  { playerOne: "Aternn", gangOne: "The Blacklight Coven", houseOne: "Escher", playerTwo: "End3r", gangTwo: "Salamanders", houseTwo: "Ironhead Squat Prospectors", resultOne: "lose", resultTwo: "win" },
+  { playerOne: "Werjan", gangOne: "Menażeria Moxxi", houseOne: "Escher", playerTwo: "kacpa022", gangTwo: "Złomowi Piraci", houseTwo: "Orlock", resultOne: "win", resultTwo: "lose" },
+  { playerOne: "Marcin z Chmielu", gangOne: "TOO FAST FOR LOVE", houseOne: "Escher", playerTwo: "LosAntos237", gangTwo: "Procesja Odkupienia", houseTwo: "Cawdor", resultOne: "win", resultTwo: "lose" },
+  { playerOne: "Adam1983", gangOne: "Wyld Babes", houseOne: "Escher", playerTwo: "Beton", gangTwo: "Brzydcy i źli", houseTwo: "Goliath", resultOne: "win", resultTwo: "lose" },
+  { playerOne: "Ciruell", gangOne: "Chłopaki \"Gryzaki\"", houseOne: "Free Ogryns", playerTwo: "Sir Cedric", gangTwo: "Gluteus Maximus", houseTwo: "Goliath", resultOne: "lose", resultTwo: "win" },
+  { playerOne: "Projectpanda", gangOne: "Die Schrotthersteller", houseOne: "Free Ogryns", playerTwo: "Vilard", gangTwo: "Judges of Sector 67", houseTwo: "Enforcers", resultOne: "win", resultTwo: "lose" },
+  { playerOne: "D’ark", gangOne: "V-rage", houseOne: "Goliath", playerTwo: "BrotherPit", gangTwo: "Cheap Bastards", houseTwo: "Delaque", resultOne: "win", resultTwo: "lose" },
+];
+
+const roundThreeMatches: Match[] = [
+  { playerOne: "Adam1983", gangOne: "Wyld Babes", houseOne: "Escher", playerTwo: "End3r", gangTwo: "Salamanders", houseTwo: "Ironhead Squat Prospectors" },
+  { playerOne: "Werjan", gangOne: "Menażeria Moxxi", houseOne: "Escher", playerTwo: "LosAntos237", gangTwo: "Procesja Odkupienia", houseTwo: "Cawdor" },
+  { playerOne: "Aternn", gangOne: "The Blacklight Coven", houseOne: "Escher", playerTwo: "kacpa022", gangTwo: "Złomowi Piraci", houseTwo: "Orlock" },
+  { playerOne: "Marcin z Chmielu", gangOne: "TOO FAST FOR LOVE", houseOne: "Escher", playerTwo: "Karmatis", gangTwo: "Architekci Ciał", houseTwo: "Van Saar" },
+  { playerOne: "Blackart", gangOne: "Warp-Fried Spritzers", houseOne: "Escher", playerTwo: "Beton", gangTwo: "Brzydcy i źli", houseTwo: "Goliath" },
+  { playerOne: "Sir Cedric", gangOne: "Gluteus Maximus", houseOne: "Goliath", playerTwo: "Projectpanda", gangTwo: "Die Schrotthersteller", houseTwo: "Free Ogryns" },
+  { playerOne: "Ciruell", gangOne: "Chłopaki \"Gryzaki\"", houseOne: "Free Ogryns", playerTwo: "BrotherPit", gangTwo: "Cheap Bastards", houseTwo: "Delaque" },
+  { playerOne: "Vilard", gangOne: "Judges of Sector 67", houseOne: "Enforcers", playerTwo: "D’ark", gangTwo: "V-rage", houseTwo: "Goliath" },
 ];
 
 export function RaportPage() {
@@ -84,6 +95,28 @@ export function RaportPage() {
                 <p>Termin rundy: <time dateTime="2026-11-26">26 listopada</time> – <time dateTime="2026-12-06">6 grudnia 2026</time></p>
               </div>
               <ReportsTable matches={roundTwoMatches} showTerritories={false} />
+            </section>
+            <section className="mt-12 space-y-6 border-t border-[#bebdbc] pt-8" aria-labelledby="round-three-title">
+              <h2 id="round-three-title" className={roundHeadingClass} style={labelStyle}>RUNDA III — OBY TO BYŁO TEGO WARTE</h2>
+              <img
+                src="/runda3.jpg"
+                alt="Gangi gromadzą się wokół starego terminala kolejowego w Kopcu"
+                width={1916}
+                height={821}
+                className="h-auto w-full"
+                loading="lazy"
+              />
+              <div className="space-y-3 text-[#6e757c] text-[18px] leading-[28px]" style={bodyStyle}>
+                <p>Walka o rozrzucone ładunki dobiegła końca, ale radość zwycięzców nie trwała długo. Większość zrabowanych skrzyń transportowych zabezpieczona jest imperialnymi zamkami szyfrowymi, a próby ich siłowego otwarcia mogą bezpowrotnie zniszczyć zawartość.</p>
+                <p>Po Kopcu krąży jednak informacja o starym terminalu obsługi transportu kolejowego, w którego pamięci powinny znajdować się kody dostępu do przewożonych ładunków. Wystarczy dostać się do terminala, złamać jego zabezpieczenia i wykraść te kody. Problem w tym, że wokół terminala zaczynają gromadzić się wszyscy desperaci z ostatniego biegu.</p>
+              </div>
+              <div className={roundHeadingClass} style={labelStyle}>
+                <p>Deployment: Stand Off</p>
+                <p>Objective: King of the Hive</p>
+                <p>Crew: Strike Force</p>
+                <p>Termin rundy: <time dateTime="2026-12-08">8</time>–<time dateTime="2026-12-31">31 grudnia 2026</time></p>
+              </div>
+              <ReportsTable matches={roundThreeMatches} showTerritories={false} />
             </section>
           </div>
         </section>
