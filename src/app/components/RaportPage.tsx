@@ -109,6 +109,7 @@ export function RaportPage() {
               <div className="space-y-3 text-[#6e757c] text-[18px] leading-[28px]" style={bodyStyle}>
                 <p>Walka o rozrzucone ładunki dobiegła końca, ale radość zwycięzców nie trwała długo. Większość zrabowanych skrzyń transportowych zabezpieczona jest imperialnymi zamkami szyfrowymi, a próby ich siłowego otwarcia mogą bezpowrotnie zniszczyć zawartość.</p>
                 <p>Po Kopcu krąży jednak informacja o starym terminalu obsługi transportu kolejowego, w którego pamięci powinny znajdować się kody dostępu do przewożonych ładunków. Wystarczy dostać się do terminala, złamać jego zabezpieczenia i wykraść te kody. Problem w tym, że wokół terminala zaczynają gromadzić się wszyscy desperaci z ostatniego biegu.</p>
+                <p><strong>W rundzie III sojusz Escher zdecydował się wypuścić stada Phelynxów do zamieszkanych sektorów Kopca. W bitwach z udziałem gangów sojuszu obowiązuje przywilej <a href="/zasady#noc-dlugich-szponow" className="text-[#1c3b56] underline underline-offset-2">„Noc długich szponów”</a>.</strong></p>
               </div>
               <div className={roundHeadingClass} style={labelStyle}>
                 <p>Deployment: Stand Off</p>

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { PageLayout } from "./PageLayout";
 import { motion } from "motion/react";
 import necromundaLogo from "@/imports/Necromunda.b64";
@@ -11,6 +12,12 @@ const bodyStyle = {
 };
 
 export function ZasadyPage() {
+  useEffect(() => {
+    if (window.location.hash === "#noc-dlugich-szponow") {
+      document.getElementById("noc-dlugich-szponow")?.scrollIntoView();
+    }
+  }, []);
+
   return (
     <PageLayout>
       <div className="relative overflow-hidden">
@@ -156,7 +163,7 @@ export function ZasadyPage() {
                       <p>Chemiczki Escher wzbogacają wodę o osłabiającą mieszankę. Przed bitwą wylosuj <strong>D3 wojowników ze starting crew przeciwnika</strong>, bez powtórzeń. Rozpoczynają bitwę ze stanem <strong>Intoxicated.</strong> Jeśli skład jest mniejszy niż wynik rzutu, efekt obejmuje go w całości.</p>
                     </li>
                     <li>
-                      <strong>Noc długich szponów</strong>
+                      <strong id="noc-dlugich-szponow" className="scroll-mt-24">Noc długich szponów</strong>
                       <p>Escher wypuszczają stada Phelynxów do wrogich sektorów. Nie wszyscy zdążą wylizać rany. Przed bitwą rzuć k6 za <strong>każdego wojownika gangu przeciwnika poza liderem.</strong> Przy wyniku <strong>6</strong> wojownik rozpoczyna bitwę ze stanem <strong>Injured</strong>, zachowując pełną liczbę <strong>Wounds.</strong> Medyk może usunąć ten stan na zwykłych zasadach.</p>
                     </li>
                   </ol>
